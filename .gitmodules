@@ -1,0 +1,6 @@
+[submodule "sublime-text"]
+	path = sublime-text
+	url = git@github.com:Sparking2/config.sublime-text.git
+[submodule "zed"]
+	path = zed
+	url = git@github.com:Sparking2/config.zed.git
