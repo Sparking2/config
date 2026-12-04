@@ -37,11 +37,14 @@ Adjust the shell (`bash`, `zsh`, `fish`, `pwsh`) as needed.
 
 ## Updating
 
-Pull the latest commits for each submodule:
+Sync every submodule to the latest commits on its tracked branch:
 
 ```bash
-git submodule update --remote --merge
+sh scripts/sync.sh
 ```
+
+On Windows, run the same command from Git Bash (installed with Git). The script
+only uses `git` and `sh`, so there is nothing extra to install.
 
 Work inside a submodule like any normal repo (`cd zed`), then commit the updated
 submodule pointer here afterwards.
