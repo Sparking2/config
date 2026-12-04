@@ -43,8 +43,19 @@ Sync every submodule to the latest commits on its tracked branch:
 sh scripts/sync.sh
 ```
 
-On Windows, run the same command from Git Bash (installed with Git). The script
-only uses `git` and `sh`, so there is nothing extra to install.
+On Windows, use the wrapper from `cmd`:
+
+```bat
+sync.cmd
+```
+
+or from PowerShell:
+
+```powershell
+.\sync.cmd
+```
+
+Both wrappers only call `git`, so there is nothing extra to install.
 
 Work inside a submodule like any normal repo (`cd zed`), then commit the updated
 submodule pointer here afterwards.

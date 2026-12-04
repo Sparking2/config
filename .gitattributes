@@ -1,2 +1,4 @@
 # Keep shell scripts LF so they run under sh on every platform.
 *.sh text eol=lf
+# Batch files use CRLF on Windows.
+*.cmd text eol=crlf
